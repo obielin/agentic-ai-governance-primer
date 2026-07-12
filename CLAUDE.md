@@ -66,14 +66,33 @@ Before editing anything, in order:
 5. **Search for an existing object covering the same Concept, Threat, or
    Control** before creating a new file. Design Principle 10 in
    `ARCHITECTURE.md` ("minimal duplication") means a near-duplicate is a
-   defect, not a contribution. If something close already exists, prefer
-   extending or cross-referencing it over creating a parallel version.
+   defect, not a contribution. This search must explicitly check the core
+   recurring terms most likely to drift into near-duplicates over time —
+   planner, executor, tool registry, memory, agent loop, authority,
+   delegation, and any other term already defined in `WRITING_GUIDE.md`
+   Section 2 — not just the specific topic name at hand. If an equivalent
+   definition already exists, reuse it and link to it; do not redefine it
+   with different wording, even if the new wording seems clearer. If
+   something close already exists, prefer extending or cross-referencing
+   it over creating a parallel version.
 6. **Identify the object type** of what you are about to write (Concept,
    Threat, Control, Pattern, Checklist, Template, Case Study, Evaluation,
    Mapping, or Reference — ARCHITECTURE.md Section 6) before drafting a
    single sentence. A file that turns out to mix two object types is a sign
    the task needs to be split into two files, not a sign the taxonomy
    doesn't fit this particular case.
+7. **List every existing repository document or chapter the new content
+   will reference or depend on**, before drafting. This is the same
+   inspection this sequence already requires — reading `ARCHITECTURE.md`,
+   checking the file tree, searching for duplicates — applied specifically
+   to what the new content will point to, so a chapter is never drafted
+   against a document you haven't actually confirmed exists in its current
+   form.
+8. **List which future, not-yet-written topics (per `ROADMAP.md` Section
+   2) are expected to build on or reference this content once it exists.**
+   Knowing this in advance shapes what the content needs to expose for
+   later topics to link to, rather than requiring a rewrite once those
+   topics are drafted.
 
 Treat this sequence as mandatory for any change beyond a trivial typo fix.
 Skipping it is the most common way an assistant introduces structural drift
@@ -327,6 +346,16 @@ crossing one of these, stop and say so rather than finding a way around it.
     piece of content belongs to when it's genuinely ambiguous.** Ask,
     rather than picking the closest-looking option and hoping it holds up
     under review.
+11. **Never introduce new terminology not already in `WRITING_GUIDE.md`
+    Section 2, new taxonomies, new maturity models, new governance
+    principles, new architectural layers beyond `ARCHITECTURE.md` Section
+    13's fixed list, or new evidence-confidence classifications beyond
+    `WRITING_GUIDE.md` Section 5's six categories — unless the specific
+    task explicitly instructs it.** This prevents near-synonymous terms
+    (for example, "capability boundary," "permission boundary," and
+    "authority boundary" all describing the same underlying concept) from
+    accumulating across chapters over time, which would undermine the
+    terminology discipline the rest of the repository depends on.
 
 ---
 
