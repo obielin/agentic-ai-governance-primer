@@ -21,6 +21,7 @@ a human to approve an action before it is taken — as a mitigation.
 **Cited by:**
 - [`docs/04-security-controls/tool-permissions.md`](../docs/04-security-controls/tool-permissions.md)
 - [`docs/01-foundations/human-oversight.md`](../docs/01-foundations/human-oversight.md)
+- [`docs/03-governance-controls/human-oversight.md`](../docs/03-governance-controls/human-oversight.md)
 
 **Evidence classification:** Established evidence — official guidance
 from a named security standards organization (OWASP), verified directly
