@@ -15,10 +15,12 @@ enables damaging actions in response to unexpected or ambiguous LLM
 outputs, rooted in excessive functionality, excessive permissions, or
 excessive autonomy. States that authorization should be implemented in
 downstream systems rather than relying on an LLM to decide whether an
-action is allowed.
+action is allowed, and recommends human-in-the-loop control — requiring
+a human to approve an action before it is taken — as a mitigation.
 
 **Cited by:**
-[`docs/04-security-controls/tool-permissions.md`](../docs/04-security-controls/tool-permissions.md).
+- [`docs/04-security-controls/tool-permissions.md`](../docs/04-security-controls/tool-permissions.md)
+- [`docs/01-foundations/human-oversight.md`](../docs/01-foundations/human-oversight.md)
 
 **Evidence classification:** Established evidence — official guidance
 from a named security standards organization (OWASP), verified directly
