@@ -3,7 +3,7 @@
 The repository's Reference objects, centralized so citation reuse is
 trackable (ARCHITECTURE.md Section 8).
 
-Status: 3 entries —
+Status: 4 entries —
 [`owasp-llm01-prompt-injection.md`](owasp-llm01-prompt-injection.md)
 (cited from
 [`docs/02-risk-and-threats/prompt-injection.md`](../docs/02-risk-and-threats/prompt-injection.md)),
@@ -13,7 +13,10 @@ Status: 3 entries —
 [`docs/01-foundations/human-oversight.md`](../docs/01-foundations/human-oversight.md),
 and
 [`docs/03-governance-controls/human-oversight.md`](../docs/03-governance-controls/human-oversight.md)),
-and
 [`owasp-a09-2021-logging-monitoring-failures.md`](owasp-a09-2021-logging-monitoring-failures.md)
 (cited from
-[`docs/05-observability-and-audit/observability-and-audit.md`](../docs/05-observability-and-audit/observability-and-audit.md)).
+[`docs/05-observability-and-audit/observability-and-audit.md`](../docs/05-observability-and-audit/observability-and-audit.md)),
+and
+[`owasp-genai-redteaming-initiative.md`](owasp-genai-redteaming-initiative.md)
+(cited from
+[`docs/06-evaluation-and-assurance/evaluation-framework.md`](../docs/06-evaluation-and-assurance/evaluation-framework.md)).
