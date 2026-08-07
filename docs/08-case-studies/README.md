@@ -2,11 +2,12 @@
 
 Case Study objects (ARCHITECTURE.md Section 8).
 
-Status: 1 entry —
-[`invoice-processing-agent.md`](invoice-processing-agent.md), assembling
-the document-processing invoice agent scenario built incrementally
-across `agent-architecture.md`, `prompt-injection.md`, `SEC-001`,
-`GOV-001`, `observability-and-audit.md`, and
-`deny-by-default-with-escalation.md` into one hypothetical end-to-end
-deployment. Case 1 of 2 for topic 12 (ROADMAP.md Section 2); case 2 not
-yet started.
+Status: 2 entries —
+[`invoice-processing-agent.md`](invoice-processing-agent.md) (case 1)
+and
+[`customer-support-refund-agent.md`](customer-support-refund-agent.md)
+(case 2), both assembling this repository's existing Concept, Threat,
+Control, and Pattern objects into hypothetical end-to-end deployments,
+without introducing new ones. Together they complete the two worked
+system-design cases topic 12 (ROADMAP.md Section 2), the final v0.1
+topic, requires.
